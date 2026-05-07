@@ -1,0 +1,40 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Noto+Serif+JP:wght@300;400;500;600&family=Noto+Sans+JP:wght@300;400;500&display=swap");
+@import "tailwindcss";
+
+@theme inline {
+  --color-fk-base: #F6F8FA;
+  --color-fk-linen: #EDF3F6;
+  --color-fk-ink: #17212B;
+  --color-fk-soot: #0B1F2A;
+  --color-fk-muted: #5F6F7A;
+  --color-fk-line: #D9E3E8;
+  --color-fk-accent: #00A6D6;
+  --color-fk-copper: #2E6F88;
+  --color-fk-water: #0F4C63;
+  --font-sans: "Noto Sans JP", sans-serif;
+  --font-serif: "Noto Serif JP", serif;
+  --font-display: "Cormorant Garamond", serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #F6F8FA;
+  color: #17212B;
+  font-family: "Noto Sans JP", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.section-padding {
+  padding-top: 6rem;
+  padding-bottom: 6rem;
+}
+
+@media (max-width: 768px) {
+  .section-padding {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+  }
+}
